@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BackgroundColor Change</title>
+    <style>
+ *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+#main{
+  width:100%;
+  min-height:100vh;
+  padding:0 60px;   /* right left space */
+}
+
+/* Heading */
+#heading{
+  text-transform:capitalize;
+  text-align:center;
+  font-weight:bold;
+  font-size:50px;
+  padding:40px 0;
+}
+
+/* Image section */
+.imgg{
+  width:100%;
+  height:400px;
+  margin:auto;
+  border-radius:8px;
+  background:url("about.jpg") no-repeat center;
+  background-size:cover;
+}
+
+/* Text */
+#txt{
+  padding:40px 0;
+  font-size:22px;
+  line-height:1.7;
+  text-align:justify;
+}
+
+/* Color buttons */
+.parent{
+  display:flex;
+  justify-content:flex-end;
+  padding:20px 0;
+}
+
+.rolls{
+  margin:6px;
+  border-radius:50%;
+  width:30px;
+  height:30px;
+  border:1px solid black;
+  cursor:pointer;
+}
+
+#blac{ background:#000; }
+#whit{ background:#fff; }
+#aquaa{ background:aqua; }
+#pin{ background:#ff00ff; }
+
+
+/* 📱 Tablet */
+@media (max-width:768px){
+
+  #main{
+    padding:0 30px;
+  }
+
+  #heading{
+    font-size:40px;
+  }
+
+  .imgg{
+    height:300px;
+  }
+
+  #txt{
+    font-size:18px;
+  }
+}
+
+
+/* 📱 Mobile */
+@media (max-width:480px){
+
+  #main{
+    padding:0 15px;
+  }
+
+  #heading{
+    font-size:32px;
+  }
+
+  .imgg{
+    height:220px;
+  }
+
+  #txt{
+    font-size:16px;
+  }
+
+}
+    </style>
+</head>
+<body>
+    <div id="main">
+       
+      <div class="parent">
+        <div class="rolls" id="whit" onclick="changBackground('#ffffff')"></div>
+        <div class="rolls" id="pin" onclick="changBackground('#ff00ff')"></div>
+        <div class="rolls" id="aquaa" onclick="changBackground('#00FFFF')"></div>
+        <div class="rolls" id="blac" onclick="changBackground('#000000')"></div>
+
+      </div>
+        <h1 id="heading">about us</h1>
+       <div class="imgg">
+            <!-- <img src="about.jpg" alt="hero image"> -->
+        </div>
+        
+          <p id="txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum corporis, sint dolor laudantium hic adipisci illum dolores, doloribus dolorum enim ipsa aliquam reprehenderit error minus facilis quam excepturi animi!
+
+    </p>
+    </div>
+    <script>
+   /*   const pink = document.getElementById("pink");
+const aqua = document.getElementById("aqua");
+const white = document.getElementById("white");
+const black  = document.getElementById("black");
+
+const main = document.getElementById("main");
+*/ 
+const main = document.getElementById("main");
+const black = document.getElementById("blac");
+   
+      function changBackground(color){
+      main.style.background = color;
+      if(color === "#000000"){
+        main.style.color = "#ffffff";
+        black.style.border = "1px solid white"
+
+      } else{
+        main.style.color = "#000000";
+      } 
+     
+
+      }
+    </script>
+</body>
+</html>
